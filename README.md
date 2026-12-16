@@ -1,5 +1,33 @@
-This is version 1 which was written in the readme itself. 
+# simple-calculator
 
+A small command-line calculator in Java, written as a practice program. It reads two whole numbers, asks which operation to run, and prints the result.
+
+## Usage
+
+Needs a Java JDK (any recent version).
+
+```sh
+javac calculator.java
+java calculator
+```
+
+Enter two integers, then choose:
+
+| Choice | Operation |
+| --- | --- |
+| 1 | Addition |
+| 2 | Subtraction |
+| 3 | Multiplication |
+| 4 | Division (integer division) |
+| 5 | Remainder |
+
+Any other number prints "Invalid choice". Choosing 4 or 5 with a second number of 0 stops the program with an `ArithmeticException`.
+
+## Version 1
+
+The first version was written straight into this README rather than in a file. It prints every result at once instead of asking for an operation. It is kept here exactly as it was written; note that it has two slips (`sum=n1=n2` should be `sum=n1+n2`, and `prod=n1*n1` should be `prod=n1*n2`), which `calculator.java` fixes.
+
+```java
 import java.util.*;
 public class calculator
 {
@@ -22,4 +50,4 @@ public class calculator
      System.out.println("Remainder="+r);
     }
 }
-
+```
